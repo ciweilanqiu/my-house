@@ -1,6 +1,6 @@
 # Software requirements specification: my-house
 
-29 December 2026. Step 5 of `LIFECYCLE.md`, reviewed once by a second AI and corrected. Changed after the first approval (design tool checklist and behaviours for accounts, clashes and AI) and approved again by the owner on 29 December on a card listing them. The card did not spell out: supported browsers, the largest project supported, the items recorded as already built, the left-out third-party add-ons, and that shared projects have no "Don't save".
+29 December 2026. Step 5 of `LIFECYCLE.md`, reviewed once by a second AI and corrected. Changed after the first approval (design tool checklist and behaviours for accounts, clashes and AI) and approved again by the owner on 29 December on a card listing them. The card did not spell out: supported browsers, the largest project supported, the items recorded as already built, the left-out third-party add-ons, and that shared projects have no "Don't save". Changed again with the release 1a backlog (requirements already built marked, some moved to the whole product, QU-004 added) and approved by the owner on 29 December ("Approve all"). That card did not list the requirement ids: it said that 12 are marked as built and that some now apply to the whole product; the summary with the ids was attached to the message above it.
 
 ## 1. Introduction
 
@@ -67,9 +67,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: change
   Source: issue #637
 
-- WS-006 Home "Upload a file" works. The Upload a file card on Home opens a file picker and starts a workspace from the file (PDF → underlay).
-  Status: new
-  Source: issue #638
 
 - WS-007 Workspace facts on the workspace page. The workspace page shows Net area, Rooms, Estimated cost, To fix, the stage strip and the Next step.
   Status: built
@@ -158,7 +155,7 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/shell/stages/overview.test.ts, issue #647
 
 - WS-027 Construction stage slicer. A top-bar slicer per workspace filters views, quantities and costs by construction stage; the plan fades other stages. Known fault: issue #883.
-  Status: change
+  Status: built
   Source: existing app/src/sdk/stageFilter.ts, issue #648, issue #883
 
 - WS-028 One word for design stage vs construction stage. The old design-stage strip and the construction stages do not compete for the word "Stage". Some details wait for an owner decision, recorded in the issue.
@@ -183,9 +180,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/shell/pages/dependencies.test.ts, issue #653
 
-- WS-033 Quiet impact banner. The "Important consequences / pinned dependents fall behind" banner appears only when it needs a decision, never stacked three deep. Some details wait for an owner decision, recorded in the issue.
-  Status: new
-  Source: issue #654
 
 - WS-034 Cross-workspace references. An item can read another workspace's output, pinned by default, never written back.
   Status: built
@@ -205,9 +199,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/shell/editor/compare.test.ts, issue #657
 
-- WS-038 Compare shows names, not code. The compare and duplicate views show element names and plain words.
-  Status: new
-  Source: issue #658
 
 - WS-039 Scenarios pick one variant per item. Every item has one or more variants (1.. ). A scenario picks exactly one variant per item and can be compared with another. Some details wait for an owner decision, recorded in the issue.
   Status: new
@@ -316,8 +307,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/shell/editor/v2/v2.test.tsx, issue #704
 
 - SH-011 Basic and Pro. Basic shows up to six main fields per selection; Pro adds technical data and gates no command.
-  Status: change
-  Source: issue #705
+  Status: built
+  Source: existing app/src/sdk/conformance.test.ts, issue #705
 
 - SH-012 Full screen with an exit button. View › Full screen hides chrome and shows an Exit button; Ctrl F1 collapses the ribbon.
   Status: built
@@ -330,7 +321,7 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
 ##### Feature: View and Edit mode
 
 - SH-014 Items open in View mode, edits only in Edit. Items open read-only (Review/View/Item tabs); Edit enables editing with Save (Ctrl S); new and empty items open in Edit. With two people in a project, saving, discarding and restoring never take away the other person's changes; how this works is decided in design.
-  Status: change
+  Status: built
   Source: existing app/src/shell/editMode.test.ts, issue #708, owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV
 
 - SH-015 Save / Don't save / Cancel. Leaving, switching to View or closing with unsaved changes asks Save / Don't save / Cancel; Don't save undoes the session. With two people in a project, saving, discarding and restoring never take away the other person's changes; how this works is decided in design. A shared project has no Don't save: every accepted change is saved and history is the way back.
@@ -351,9 +342,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/runtime/partUndo.test.ts, issue #712
 
-- SH-019 Redo kept across a reload. Redo steps survive a page reload. Some details wait for an owner decision, recorded in the issue.
-  Status: new
-  Source: issue #713
 
 - SH-020 Status bar after undo shows the right state. After an undo the status bar no longer shows the undone action.
   Status: built
@@ -381,13 +369,7 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: change
   Source: existing app/src/shell/i18n.test.ts, issue #718
 
-- SH-025 Complete Polish UI. With Polish chosen, every screen is Polish (one language per screen). Some details wait for an owner decision, recorded in the issue.
-  Status: change
-  Source: issue #719
 
-- SH-026 Units setting applies everywhere. The mm/cm/m display setting applies to every field and drawing; number formats are consistent.
-  Status: change
-  Source: issue #720
 
 ##### Feature: Accessibility and keyboard
 
@@ -403,29 +385,12 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/sdk/ui/kit/form.tsx, issue #724
 
-##### Feature: Couples first, depth behind
 
-- SH-030 Each screen first shows what a person designing their own home needs; professional settings and values are one step away and lose nothing.
-  Status: new
-  Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, R-43
-
-- SH-031 Professional terms have a plain name beside them or an explanation where they appear.
-  Status: new
-  Source: proposal
 
 ##### Feature: Every screen size
 
-- SH-032 Everything that can be done on a computer can be done on a tablet and on a phone, including drawing and editing walls, rooms and fittings.
-  Status: new
-  Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV
 
-- SH-033 All drawing works with touch and with a stylus, and every drag has a way without dragging.
-  Status: new
-  Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, R-36
 
-- SH-034 Loading, empty and error states each say what happened and what to do next.
-  Status: new
-  Source: R-45
 
 - SH-035 Each tool screen has a help entry that explains that tool, and there is one page saying how to get support.
   Status: new
@@ -437,49 +402,25 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: new
   Source: proposal
 
-- SH-037 A deleted workspace can be brought back for 30 days.
-  Status: new
-  Source: proposal
 
 - SH-038 Every drawing can be moved around and zoomed, and all of it shown in one step (Fit all).
   Status: built
   Source: existing app/src/types/floorplan/editor/Editor.tsx, proposal
 
-- SH-039 A grid can be shown on a drawing, and what is drawn can be made to keep to it.
-  Status: new
-  Source: proposal
 
-- SH-040 Several objects can be selected by clicks or by a box and then moved, changed or deleted together.
-  Status: new
-  Source: proposal
 
-- SH-041 Objects can be copied, pasted and duplicated inside a drawing and between drawings.
-  Status: new
-  Source: proposal
 
-- SH-042 Objects can be grouped, handled as one and ungrouped.
-  Status: new
-  Source: proposal
 
-- SH-043 Selected objects can be lined up or spaced evenly in one step.
-  Status: new
-  Source: proposal
 
 - SH-044 The person can open a list of all keyboard shortcuts.
   Status: built
   Source: existing app/src/sdk/ui/Overlays.tsx, proposal
 
-- SH-045 A right click or a long press on an object opens the commands that fit it.
-  Status: new
-  Source: proposal
 
 - SH-046 A command is found by typing its name.
   Status: built
   Source: existing app/src/shell/chrome.tsx, proposal
 
-- SH-047 A palm resting on the screen does not draw while a pen is used.
-  Status: new
-  Source: proposal
 
 - SH-048 A person can choose a light or a dark screen.
   Status: new
@@ -501,9 +442,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/store/store.test.ts, issue #725
 
-- PF-002 Drafts survive a reload. Unsaved drafts survive a reload and are rebased when the version moved; conflicts offer keep mine / take theirs. With two people in a project, saving, discarding and restoring never take away the other person's changes; how this works is decided in design. Known fault: issue #924.
-  Status: change
-  Source: existing app/src/runtime/runtime.test.ts, issue #726, owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, issue #924
 
 - PF-003 Reload after a failed save never drops data silently. A reload or rebase after a failed save can silently lose an element (a window), a whole item (Finishes) or a whole workspace's contents, and then show "Saved". Split from #843 (Muse sightings 2026-12-14, feature sweep parts 3, 6 and 9).
   Status: built
@@ -527,9 +465,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/sdk/fuzz.test.ts, issue #728
 
-- PF-008 Conflicts detected per field. Draft rebase conflicts are found per field, not per part. Some details wait for an owner decision, recorded in the issue.
-  Status: new
-  Source: issue #729
 
 ##### Feature: Contracts and plugins
 
@@ -566,8 +501,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/types/floorplan/editor/editor.test.ts, issue #736
 
 - PF-016 Trim the boot bundle by 5–10 KB. The boot bundle gets back well under its budget, so item calculations can grow again without each PR having to squeeze bytes. The first candidate is a lazy-compute mechanism in the SDK, so heavy output code (sections, drawings, rule tables) loads after startup. The rest come from the per-file list node docs/dev/perf/boot-cost.mjs app/dist --files.
-  Status: new
-  Source: issue #839
+  Status: built
+  Source: existing docs/dev/perf/bundle-size.mjs, issue #839
 
 ##### Feature: Quality gates
 
@@ -1196,8 +1131,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/types/floorplan/reference.test.ts, issue #348
 
 - BL-008 Show which side the wall will be drawn on. While drawing, the preview shows the side the wall body will take relative to the line.
-  Status: new
-  Source: issue #349
+  Status: built
+  Source: existing app/src/types/floorplan/drawing.test.ts, issue #349
 
 - BL-009 Slanted (general) walls. Walls can run at any angle; a slanted wall drawn face to face keeps its direction and joins both walls.
   Status: built
@@ -1262,7 +1197,7 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/types/floorplan/editor/PropsPane.tsx, issue #363
 
 - BL-024 Wall types have one owner across storeys. The lowest house floor plan owns the wall types; storeys above read them and edits are routed to the owner. Known fault: issue #894.
-  Status: change
+  Status: built
   Source: existing app/src/runtime/walltypes-shared.test.ts, issue #364, issue #894
 
 - BL-025 Insulation grows outward when thickened. Thickening the insulation of an exterior wall moves its outer face, not the room face.
@@ -1274,8 +1209,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: issue #366
 
 - BL-027 Wall type dropdown stays on screen. The wall type list opens within the window.
-  Status: new
-  Source: issue #367
+  Status: built
+  Source: existing app/src/types/floorplan/editor/PropsPane.tsx, issue #367
 
 - BL-028 Change the finish or another non-core layer of one wall side. Besides insulation, the finish, membrane or air gap on one side of a wall can have its own thickness.
   Status: built
@@ -1340,8 +1275,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: issue #381
 
 - BL-043 Bathroom door is not an entrance door. A 0.90 m door into a bathroom is not checked against entrance-door rules.
-  Status: new
-  Source: issue #382
+  Status: built
+  Source: existing app/src/engine/rules.test.ts, issue #382
 
 ##### Feature: Rooms
 
@@ -1492,8 +1427,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/types/floorplan/editor/drafts.test.ts, issue #414
 
 - BL-079 Ctrl+A selects all elements, not the page. Ctrl+A in the canvas selects all elements of the plan.
-  Status: new
-  Source: issue #415
+  Status: built
+  Source: existing app/src/types/floorplan/editor/editor.test.ts, issue #415
 
 - BL-080 On-object actions per selection. Walls, doors, windows and multi-selections get at most four on-object actions, each one undoable command.
   Status: built
@@ -1530,8 +1465,8 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Source: existing app/src/types/floorplan/editor/rescale.test.ts, issue #420
 
 - BL-088 Pan while tracing. The view can be panned while tracing without starting a selection box.
-  Status: new
-  Source: issue #421
+  Status: built
+  Source: existing app/src/sdk/ui/CanvasView.tsx, issue #421
 
 ##### Feature: Roofs
 
@@ -1677,10 +1612,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: built
   Source: existing app/src/types/model/scene/tools.test.ts, issue #454
 
-- BL-123 Section box and cutaway. A section box and cutaway reveal the inside; room 3D views open cut open.
-  Status: change
-  Source: issue #455
-
 - BL-124 Eye-level camera and walk-through. A first-person camera at eye height with walking and collision.
   Status: new
   Source: issue #456
@@ -1725,9 +1656,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: new
   Source: issue #798
 
-- BL-134 One Building card; 2D and 3D are view modes, not item types. The gallery has a single "Building" card. Plan and 3D are view modes of the same item (#823), not separate item types. The separate "3D model" item type is no longer offered.
-  Status: new
-  Source: issue #962
 
 ##### Feature: Rooms item
 
@@ -1797,9 +1725,6 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
   Status: new
   Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, R-25
 
-- BL-150 A person starts a flat without creating a plot and sees no stages that apply only to a house.
-  Status: new
-  Source: proposal
 
 ##### Feature: Which building rules apply
 
@@ -2769,6 +2694,83 @@ People use it in a current browser with mouse and keyboard, touch or stylus. It 
 - QU-003 A first-time user creates a room with a door and a window without outside help within 5 minutes.
   Status: new
   Source: proposal
+
+- QU-004 Faults reported in the open issues of the existing product are corrected.
+  Status: new
+  Source: issue #841, issue #850, issue #854, issue #855, issue #865, issue #867, issue #869, issue #871, issue #872, issue #876, issue #877, issue #882, issue #886, issue #888, issue #891, issue #893, issue #896, issue #897, issue #898, issue #900, issue #909, issue #920, issue #986
+- SH-032 Everything that can be done on a computer can be done on a tablet and on a phone, including drawing and editing walls, rooms and fittings.
+  Status: new
+  Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV
+- SH-033 All drawing works with touch and with a stylus, and every drag has a way without dragging.
+  Status: new
+  Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, R-36
+- SH-039 A grid can be shown on a drawing, and what is drawn can be made to keep to it.
+  Status: new
+  Source: proposal
+- SH-040 Several objects can be selected by clicks or by a box and then moved, changed or deleted together.
+  Status: built
+  Source: existing app/src/types/floorplan/editor/editor.test.ts, proposal
+- SH-041 Objects can be copied, pasted and duplicated inside a drawing and between drawings.
+  Status: new
+  Source: proposal
+- SH-042 Objects can be grouped, handled as one and ungrouped.
+  Status: new
+  Source: proposal
+- SH-043 Selected objects can be lined up or spaced evenly in one step.
+  Status: new
+  Source: proposal
+- SH-045 A right click or a long press on an object opens the commands that fit it.
+  Status: built
+  Source: existing app/src/types/floorplan/editor/chrome.test.tsx, proposal
+- SH-047 A palm resting on the screen does not draw while a pen is used.
+  Status: new
+  Source: proposal
+- WS-033 Quiet impact banner. The "Important consequences / pinned dependents fall behind" banner appears only when it needs a decision, never stacked three deep. Some details wait for an owner decision, recorded in the issue.
+  Status: new
+  Source: issue #654
+- WS-038 Compare shows names, not code. The compare and duplicate views show element names and plain words.
+  Status: new
+  Source: issue #658
+- SH-037 A deleted workspace can be brought back for 30 days.
+  Status: new
+  Source: proposal
+- SH-019 Redo kept across a reload. Redo steps survive a page reload. Some details wait for an owner decision, recorded in the issue.
+  Status: new
+  Source: issue #713
+- PF-002 Drafts survive a reload. Unsaved drafts survive a reload and are rebased when the version moved; conflicts offer keep mine / take theirs. With two people in a project, saving, discarding and restoring never take away the other person's changes; how this works is decided in design. Known fault: issue #924.
+  Status: change
+  Source: existing app/src/runtime/runtime.test.ts, issue #726, owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, issue #924
+- PF-008 Conflicts detected per field. Draft rebase conflicts are found per field, not per part. Some details wait for an owner decision, recorded in the issue.
+  Status: new
+  Source: issue #729
+- WS-006 Home "Upload a file" works. The Upload a file card on Home opens a file picker and starts a workspace from the file (PDF → underlay).
+  Status: new
+  Source: issue #638
+- BL-134 One Building card; 2D and 3D are view modes, not item types. The gallery has a single "Building" card. Plan and 3D are view modes of the same item (#823), not separate item types. The separate "3D model" item type is no longer offered.
+  Status: new
+  Source: issue #962
+- BL-150 A person starts a flat without creating a plot and sees no stages that apply only to a house.
+  Status: new
+  Source: proposal
+- SH-025 Complete Polish UI. With Polish chosen, every screen is Polish (one language per screen). Some details wait for an owner decision, recorded in the issue.
+  Status: change
+  Source: issue #719
+- SH-026 Units setting applies everywhere. The mm/cm/m display setting applies to every field and drawing; number formats are consistent.
+  Status: change
+  Source: issue #720
+- SH-030 Each screen first shows what a person designing their own home needs; professional settings and values are one step away and lose nothing.
+  Status: new
+  Source: owner https://claude.ai/code/project/chan_01S86adQzN7gmme4HyAwyGTa?thread=cmsg_01S86adQzN7gmme4HyAwyGTaFSnwZypGLiPJetJ3trHLoV, R-43
+- SH-031 Professional terms have a plain name beside them or an explanation where they appear.
+  Status: new
+  Source: proposal
+- SH-034 Loading, empty and error states each say what happened and what to do next.
+  Status: new
+  Source: R-45
+
+- BL-123 Section box and cutaway. A section box and cutaway reveal the inside; room 3D views open cut open.
+  Status: change
+  Source: issue #455
 
 ### 3.4 Performance requirements
 - QP-001 On a mid-range phone and connection the first screen is usable within 2.5 seconds and an input answers within 200 milliseconds (75th percentile).

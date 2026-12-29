@@ -20,7 +20,6 @@ Not checked: whether another of the owner's products has a part to reuse (this w
 - Shell: Help and onboarding | build | Part of the existing application or follows from it; the logic is our own.
 - Shell: Language and units | build | Part of the existing application or follows from it; the logic is our own.
 - Shell: Accessibility and keyboard | build | Part of the existing application or follows from it; the logic is our own.
-- Shell: Couples first, depth behind | build | Part of the existing application or follows from it; the logic is our own.
 - Shell: Every screen size | build | Part of the existing application or follows from it; the logic is our own.
 - Shell: Design tool basics | build | Part of the existing application or follows from it; the logic is our own.
 - Platform: Storage | build | Part of the existing application or follows from it; the logic is our own.
@@ -120,7 +119,32 @@ Not checked: whether another of the owner's products has a part to reuse (this w
 - QU-001 | build | Met by how the application and its server are built, and checked by script.
 - QU-002 | build | Met by how the application and its server are built, and checked by script.
 - QU-003 | build | Met by how the application and its server are built, and checked by script.
+- QU-004 | build | Built in the existing application; the logic is our own.
 - QP-001 | build | Met by how the application and its server are built, and checked by script.
+- SH-034 | build | Built in the existing application; the logic is our own.
+- SH-031 | build | Built in the existing application; the logic is our own.
+- SH-030 | build | Built in the existing application; the logic is our own.
+- SH-026 | build | Built in the existing application; the logic is our own.
+- SH-025 | build | Built in the existing application; the logic is our own.
+- BL-150 | build | Built in the existing application; the logic is our own.
+- BL-134 | build | Built in the existing application; the logic is our own.
+- BL-123 | build | Built in the existing application; the logic is our own.
+- WS-006 | build | Built in the existing application; the logic is our own.
+- PF-008 | build | Built in the existing application; the logic is our own.
+- PF-002 | build | Built in the existing application; the logic is our own.
+- SH-019 | build | Built in the existing application; the logic is our own.
+- WS-033 | build | Built in the existing application; the logic is our own.
+- WS-038 | build | Built in the existing application; the logic is our own.
+- SH-037 | build | Built in the existing application; the logic is our own.
+- SH-032 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-033 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-039 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-040 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-041 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-042 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-043 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-045 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
+- SH-047 | build | Built in the drawing editors and their shared drawing code; the logic is our own.
 - QP-002 | build | Met by how the application and its server are built, and checked by script.
 - QE-001 | build | Met by how the application and its server are built, and checked by script.
 
